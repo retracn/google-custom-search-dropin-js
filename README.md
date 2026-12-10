@@ -9,7 +9,7 @@ It works with **`googleapis` (`google.customsearch('v1').cse.list`), `fetch`, ax
 ## Install
 
 ```bash
-npm install google-custom-search-dropin
+npm install github:retracn/google-custom-search-dropin-js
 ```
 
 You need an Apify API token: create a [free Apify account](https://console.apify.com/sign-up) and copy the token from [Settings → API & Integrations](https://console.apify.com/settings/integrations). The free plan's monthly credit covers about 1,000 searches.
@@ -29,7 +29,7 @@ for (const item of res.data.items) console.log(item.title, item.link);
 ## Option 2: no code change (apps you don't maintain)
 
 ```bash
-npm install google-custom-search-dropin
+npm install github:retracn/google-custom-search-dropin-js
 export CUSTOM_SEARCH_DROPIN_TOKEN=your_apify_token
 export NODE_OPTIONS="--require google-custom-search-dropin/register"
 ```
@@ -54,7 +54,7 @@ install({ token: '...', endpoint: 'https://your-own-endpoint/customsearch/' });
 
 `install()` wraps `globalThis.fetch` and `https.request` / `https.get`. When a URL starts with Google's Custom Search address it swaps in the drop-in address and adds `Authorization: Bearer <token>`. About 100 lines: read [`index.js`](index.js).
 
-Python? Use [`pip install google-custom-search-dropin`](https://github.com/retracn/google-custom-search-dropin).
+Python? Use [`pip install git+https://github.com/retracn/google-custom-search-dropin`](https://github.com/retracn/google-custom-search-dropin).
 
 Not affiliated with Google. "Google" and "Custom Search" are Google's trademarks.
 
