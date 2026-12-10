@@ -1,0 +1,17 @@
+{
+  "name": "google-custom-search-dropin",
+  "version": "1.0.0",
+  "description": "Keep Node.js code that calls Google's Custom Search JSON API working after the 1 January 2027 shutdown: one line or one env var redirects googleapis, fetch, axios and node-fetch requests to a drop-in with the same JSON.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" }, "./register": "./register.js" },
+  "files": ["index.js", "index.d.ts", "register.js"],
+  "scripts": { "test": "node --test test/" },
+  "engines": { "node": ">=18" },
+  "keywords": ["google-custom-search", "custom-search-json-api", "customsearch", "programmable-search-engine", "googleapis", "google-search-api", "cse", "shutdown", "drop-in", "apify"],
+  "repository": { "type": "git", "url": "git+https://github.com/retracn/google-custom-search-dropin-js.git" },
+  "homepage": "https://github.com/retracn/google-custom-search-dropin-js#readme",
+  "bugs": { "url": "https://github.com/retracn/google-custom-search-dropin-js/issues" },
+  "author": "AutomationNation",
+  "license": "MIT"
+}
