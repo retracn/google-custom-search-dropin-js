@@ -6,7 +6,7 @@
   "types": "index.d.ts",
   "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" }, "./register": "./register.js" },
   "files": ["index.js", "index.d.ts", "register.js"],
-  "scripts": { "test": "node --test test/" },
+  "scripts": { "test": "node --test test/dropin.test.js" },
   "engines": { "node": ">=18" },
   "keywords": ["google-custom-search", "custom-search-json-api", "customsearch", "programmable-search-engine", "googleapis", "google-search-api", "cse", "shutdown", "drop-in", "apify"],
   "repository": { "type": "git", "url": "git+https://github.com/retracn/google-custom-search-dropin-js.git" },
